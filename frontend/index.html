@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Potter Heads Memory Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Potter Heads Memory Game</h1>
+    </header>
+
+    <main>
+        <section class="game-info">
+            <p>Reveals: <span id="counter">0</span></p>
+            <p>Time: <span id="timer">00:00</span></p>
+        </section>
+
+        <section id="game-board">
+
+            <!-- Temporary sample cards for development -->
+
+            <button class="card" data-pair="harry">
+                <span class="card-back">⚡</span>
+                <span class="card-front">Harry Potter</span>
+            </button>
+
+            <button class="card" data-pair="hermione">
+                <span class="card-back">⚡</span>
+                <span class="card-front">Hermione</span>
+            </button>
+
+            <button class="card" data-pair="harry">
+                <span class="card-back">⚡</span>
+                <span class="card-front">Harry Potter</span>
+            </button>
+
+            <button class="card" data-pair="hermione">
+                <span class="card-back">⚡</span>
+                <span class="card-front">Hermione</span>
+            </button>
+
+        </section>
+
+        <section class="game-controls">
+            <button id="start-button">Start Game</button>
+            <button id="restart-button">Restart Game</button>
+        </section>
+
+        <p id="win-message" hidden>
+            Brilliant magic, wizard! All pairs found!
+        </p>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
