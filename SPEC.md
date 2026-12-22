@@ -55,7 +55,8 @@ Card structure (created by JS): `button.card > span.card-back + span.card-front 
 - API: `GET https://potter-heads-memory-game-api.onrender.com/cards` returns the 6 unique cards as JSON.
 - The frontend fetches them, doubles them and shuffles them. Matching uses the card `id`.
 - Images live in `frontend/images/`. File names: lowercase, no spaces (e.g. `owl.svg`), and they must match `image_url` exactly.
-- Final 6 cards: TBD (Shangeerth).
+- - Final 6 cards (MVP): winged-ball.svg, hat.svg, wand.svg, glasses.svg, owl.svg, potion.svg. Each is used twice = 12 cards.
+- Card back: card-back.svg (keep it small, under 100 KB, as it shows on every card).
 
 ## 8. Done when
 - [ ] 12 shuffled cards show, fetched from the API
