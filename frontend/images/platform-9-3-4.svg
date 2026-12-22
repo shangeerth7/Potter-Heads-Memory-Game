@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <!-- Soft Warm Golden Glow Behind Sign -->
+    <radialGradient id="warmAura" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.22"/>
+      <stop offset="65%" stop-color="#7f1d1d" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#7f1d1d" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Cast Iron Frame Gradient -->
+    <linearGradient id="ironGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#374151"/>
+      <stop offset="30%" stop-color="#1f2937"/>
+      <stop offset="70%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#030712"/>
+    </linearGradient>
+
+    <!-- Vintage Cream Enamel Sign Face -->
+    <radialGradient id="enamelCream" cx="48%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#fffbeb"/>
+      <stop offset="65%" stop-color="#fef3c7"/>
+      <stop offset="92%" stop-color="#fde68a"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </radialGradient>
+
+    <!-- Crimson Red Inner Border & Accents -->
+    <linearGradient id="crimsonGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#b91c1c"/>
+      <stop offset="50%" stop-color="#991b1b"/>
+      <stop offset="100%" stop-color="#7f1d1d"/>
+    </linearGradient>
+
+    <!-- Antique Brass / Gold Highlight -->
+    <linearGradient id="brassGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="40%" stop-color="#d97706"/>
+      <stop offset="75%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#92400e"/>
+    </linearGradient>
+
+    <!-- Sparkle Symbol -->
+    <path id="star4" d="M0-14 Q0 0 14 0 Q0 0 0 14 Q0 0-14 0 Q0 0 0-14Z" fill="#fde047"/>
+  </defs>
+
+  <!-- Subtle Ambient Glow -->
+  <circle cx="300" cy="300" r="280" fill="url(#warmAura)"/>
+
+  <!-- Wrought-Iron Wall Bracket & Scrollwork -->
+  <g stroke="url(#ironGrad)" fill="none" stroke-linecap="round">
+    <!-- Horizontal mounting bar -->
+    <rect x="38" y="286" width="524" height="28" rx="8" fill="url(#ironGrad)" stroke="#4b5563" stroke-width="1.5"/>
+    <!-- Left & Right wall mounting plates -->
+    <rect x="28" y="252" width="22" height="96" rx="6" fill="url(#ironGrad)" stroke="#4b5563" stroke-width="1.5"/>
+    <rect x="550" y="252" width="22" height="96" rx="6" fill="url(#ironGrad)" stroke="#4b5563" stroke-width="1.5"/>
+    <!-- Bracket rivets -->
+    <circle cx="39" cy="268" r="3.5" fill="#9ca3af" stroke="none"/>
+    <circle cx="39" cy="332" r="3.5" fill="#9ca3af" stroke="none"/>
+    <circle cx="561" cy="268" r="3.5" fill="#9ca3af" stroke="none"/>
+    <circle cx="561" cy="332" r="3.5" fill="#9ca3af" stroke="none"/>
+
+    <!-- Decorative Victorian iron scrolls -->
+    <path d="M 50 286 C 50 225, 95 205, 122 232 C 138 248, 125 270, 108 262 C 96 256, 102 242, 112 245" stroke-width="6"/>
+    <path d="M 50 314 C 50 375, 95 395, 122 368 C 138 352, 125 330, 108 338 C 96 344, 102 358, 112 355" stroke-width="6"/>
+    <path d="M 550 286 C 550 225, 505 205, 478 232 C 462 248, 475 270, 492 262 C 504 256, 498 242, 488 245" stroke-width="6"/>
+    <path d="M 550 314 C 550 375, 505 395, 478 368 C 462 352, 475 330, 492 338 C 504 344, 498 358, 488 355" stroke-width="6"/>
+  </g>
+
+  <!-- Outer Heavy Cast-Iron Circular Medallion Frame -->
+  <circle cx="300" cy="300" r="222" fill="url(#ironGrad)" stroke="#4b5563" stroke-width="3"/>
+  <circle cx="300" cy="300" r="208" fill="none" stroke="url(#brassGrad)" stroke-width="2" stroke-opacity="0.65"/>
+
+  <!-- Cream Enamel Sign Face -->
+  <circle cx="300" cy="300" r="196" fill="url(#enamelCream)" stroke="#111827" stroke-width="4"/>
+
+  <!-- Classic Crimson & Black Concentric Enamel Rings -->
+  <circle cx="300" cy="300" r="182" fill="none" stroke="url(#crimsonGrad)" stroke-width="7"/>
+  <circle cx="300" cy="300" r="171" fill="none" stroke="#111827" stroke-width="2"/>
+
+  <!-- Top & Bottom Arched "PLATFORM" Banners -->
+  <path id="topArc" d="M 148 265 A 155 155 0 0 1 452 265" fill="none"/>
+  <text font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="bold" letter-spacing="7" fill="#7f1d1d" text-anchor="middle">
+    <textPath href="#topArc" startOffset="50%">PLATFORM</textPath>
+  </text>
+
+  <!-- Decorative Side Diamonds -->
+  <polygon points="142,300 150,293 158,300 150,307" fill="#991b1b"/>
+  <polygon points="442,300 450,293 458,300 450,307" fill="#991b1b"/>
+
+  <!-- Main Large "9" -->
+  <text x="232" y="366"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="188"
+        font-weight="bold"
+        fill="#111827"
+        text-anchor="middle"
+        letter-spacing="-4">9</text>
+
+  <!-- Fraction "3/4" -->
+  <g transform="translate(362 300)">
+    <!-- Numerator "3" -->
+    <text x="-16" y="-22"
+          font-family="Georgia, 'Times New Roman', serif"
+          font-size="84"
+          font-weight="bold"
+          fill="#991b1b"
+          text-anchor="middle">3</text>
+
+    <!-- Diagonal Fraction Slash -->
+    <line x1="-38" y1="42" x2="38" y2="-48"
+          stroke="#111827"
+          stroke-width="9"
+          stroke-linecap="round"/>
+
+    <!-- Denominator "4" -->
+    <text x="22" y="64"
+          font-family="Georgia, 'Times New Roman', serif"
+          font-size="84"
+          font-weight="bold"
+          fill="#991b1b"
+          text-anchor="middle">4</text>
+  </g>
+
+  <!-- Bottom Winged Emblem / King's Cross Flourish -->
+  <g transform="translate(300 416)">
+    <line x1="-68" y1="0" x2="-16" y2="0" stroke="#111827" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="16" y1="0" x2="68" y2="0" stroke="#111827" stroke-width="2.2" stroke-linecap="round"/>
+    <polygon points="0,-8 10,0 0,8 -10,0" fill="#991b1b" stroke="#111827" stroke-width="1.5"/>
+    <circle cx="-74" cy="0" r="3" fill="#111827"/>
+    <circle cx="74" cy="0" r="3" fill="#111827"/>
+  </g>
+
+  <!-- Enamel Mounting Screws on Sign Face -->
+  <g fill="#4b5563" stroke="#111827" stroke-width="1.2">
+    <circle cx="300" cy="116" r="4"/>
+    <circle cx="300" cy="484" r="4"/>
+    <circle cx="116" cy="300" r="4"/>
+    <circle cx="484" cy="300" r="4"/>
+  </g>
+
+  <!-- Subtle Magical Sparkles Around the Sign -->
+  <use href="#star4" transform="translate(112 135) scale(0.95)" opacity="0.9"/>
+  <use href="#star4" transform="translate(492 142) scale(0.85)" opacity="0.85"/>
+  <use href="#star4" transform="translate(485 468) scale(0.95)" opacity="0.9"/>
+  <use href="#star4" transform="translate(115 462) scale(0.75)" opacity="0.8"/>
+
+  <g fill="#fbbf24">
+    <circle cx="148" cy="108" r="2.2" opacity="0.8"/>
+    <circle cx="458" cy="112" r="2" opacity="0.75"/>
+    <circle cx="465" cy="495" r="2.2" opacity="0.8"/>
+    <circle cx="142" cy="492" r="1.8" opacity="0.7"/>
+  </g>
+</svg>

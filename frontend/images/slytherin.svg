@@ -1,0 +1,588 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 940" width="800" height="940">
+  <defs>
+    <!-- Soft Studio Drop Shadows & Ambient Occlusion -->
+    <filter id="masterDropShadow" x="-15%" y="-10%" width="130%" height="125%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#02100a" flood-opacity="0.65"/>
+    </filter>
+    <filter id="reliefShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="2" dy="6" stdDeviation="4.5" flood-color="#03170e" flood-opacity="0.6"/>
+    </filter>
+    <filter id="innerCrevice" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#000000" flood-opacity="0.55"/>
+    </filter>
+
+    <!-- Realistic Forged Steel & Brushed Silver Armor Gradients -->
+    <linearGradient id="forgedSteel" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="16%" stop-color="#cbd5e1"/>
+      <stop offset="36%" stop-color="#64748b"/>
+      <stop offset="54%" stop-color="#e2e8f0"/>
+      <stop offset="76%" stop-color="#334155"/>
+      <stop offset="92%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+
+    <linearGradient id="steelSpecular" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="28%" stop-color="#cbd5e1"/>
+      <stop offset="68%" stop-color="#475569"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+
+    <linearGradient id="steelShadowSide" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="50%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#090d16"/>
+    </linearGradient>
+
+    <!-- Sculpted Silver Serpent Metallic Relief Gradients -->
+    <linearGradient id="silverSerpentMain" x1="15%" y1="5%" x2="85%" y2="95%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="22%" stop-color="#e2e8f0"/>
+      <stop offset="48%" stop-color="#94a3b8"/>
+      <stop offset="74%" stop-color="#475569"/>
+      <stop offset="90%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+
+    <linearGradient id="silverSerpentBelly" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="45%" stop-color="#cbd5e1"/>
+      <stop offset="85%" stop-color="#64748b"/>
+      <stop offset="100%" stop-color="#334155"/>
+    </linearGradient>
+
+    <!-- Lush Emerald Velvet & Malachite Silk Mantling Gradients -->
+    <linearGradient id="velvetEmerald" x1="10%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="28%" stop-color="#047857"/>
+      <stop offset="68%" stop-color="#064e3b"/>
+      <stop offset="100%" stop-color="#022c22"/>
+    </linearGradient>
+
+    <linearGradient id="velvetEmeraldFold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#064e3b"/>
+      <stop offset="55%" stop-color="#022c22"/>
+      <stop offset="100%" stop-color="#011712"/>
+    </linearGradient>
+
+    <!-- Deep Cloisonné Emerald Enamel Shield Field -->
+    <radialGradient id="enamelEmerald" cx="44%" cy="38%" r="68%">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="48%" stop-color="#047857"/>
+      <stop offset="85%" stop-color="#064e3b"/>
+      <stop offset="100%" stop-color="#022c22"/>
+    </radialGradient>
+
+    <!-- Antique Burnished Gold Scroll Banner Gradients -->
+    <linearGradient id="goldRibbonCylindrical" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5c2806"/>
+      <stop offset="14%" stop-color="#b45309"/>
+      <stop offset="32%" stop-color="#f59e0b"/>
+      <stop offset="50%" stop-color="#fde047"/>
+      <stop offset="68%" stop-color="#f59e0b"/>
+      <stop offset="86%" stop-color="#b45309"/>
+      <stop offset="100%" stop-color="#5c2806"/>
+    </linearGradient>
+
+    <linearGradient id="goldRibbonBackFold" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3b1702"/>
+      <stop offset="55%" stop-color="#78350f"/>
+      <stop offset="100%" stop-color="#270e01"/>
+    </linearGradient>
+
+    <!-- Ruby & Crimson Torse / Serpent Eye Gloss -->
+    <linearGradient id="crimsonSilk" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f87171"/>
+      <stop offset="45%" stop-color="#b91c1c"/>
+      <stop offset="100%" stop-color="#450a0a"/>
+    </linearGradient>
+
+    <!-- Fine Engraved Serpent-Scale Guilloché Micro-Texture -->
+    <pattern id="guillocheEmerald" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 12 0 L 24 12 L 12 24 L 0 12 Z" fill="none" stroke="#6ee7b7" stroke-width="0.5" stroke-opacity="0.14"/>
+      <path d="M 0 0 L 24 24 M 24 0 L 0 24" stroke="#ffffff" stroke-width="0.35" stroke-opacity="0.09"/>
+    </pattern>
+
+    <!-- Shield Enamel Clip Path -->
+    <clipPath id="enamelShieldClip">
+      <path d="M 244 358
+               Q 322 342, 400 342
+               Q 478 342, 556 358
+               L 556 498
+               C 556 612, 480 692, 400 736
+               C 320 692, 244 612, 244 498 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Main Realistic 3D Slytherin Heraldic Crest Assembly (No Sticker Border) -->
+  <g filter="url(#masterDropShadow)">
+
+    <!-- =================================================================== -->
+    <!-- SCULPTED BAROQUE EMERALD VELVET & SILVER ACANTHUS MANTLING          -->
+    <!-- =================================================================== -->
+    <g stroke="#03170e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+
+      <!-- LEFT BAROQUE MANTLING -->
+      <!-- Upper Embossed Silver Acanthus Foliage -->
+      <path d="M 284 212
+               C 238 172, 174 166, 124 202
+               C 154 196, 180 204, 198 218
+               C 158 212, 122 228, 102 258
+               C 146 246, 190 250, 228 268 Z"
+            fill="url(#forgedSteel)"/>
+      <path d="M 256 218 C 216 196, 174 192, 138 202 M 234 244 C 192 234, 152 238, 118 252"
+            fill="none" stroke="#ffffff" stroke-width="1.3" opacity="0.75"/>
+
+      <!-- Deep Emerald Velvet Under-Folds (Left) -->
+      <path d="M 326 204
+               C 272 214, 226 246, 206 292
+               C 242 294, 280 286, 314 266 Z"
+            fill="url(#velvetEmeraldFold)"/>
+      <path d="M 180 270
+               C 142 286, 124 326, 134 366
+               C 152 340, 176 326, 204 322 Z"
+            fill="url(#velvetEmeraldFold)"/>
+
+      <!-- Lush Sculpted Emerald Velvet Plumes (Left) -->
+      <path d="M 334 176
+               C 264 182, 206 216, 180 268
+               C 152 240, 110 246, 90 286
+               C 68 326, 76 378, 98 406
+               C 88 384, 92 362, 108 352
+               C 88 386, 90 428, 114 456
+               C 124 430, 140 416, 160 412
+               C 144 440, 146 476, 166 500
+               C 178 466, 198 436, 226 420
+               C 204 388, 202 344, 228 314
+               C 262 324, 304 318, 336 294 Z"
+            fill="url(#velvetEmerald)"/>
+
+      <!-- Silver Embroidery Trim Along Velvet Plume Edges (Left) -->
+      <path d="M 180 268 C 152 240, 110 246, 90 286 C 72 320, 76 362, 92 392"
+            fill="none" stroke="url(#steelSpecular)" stroke-width="2.4" opacity="0.85"/>
+      <path d="M 108 352 C 90 384, 92 424, 114 452"
+            fill="none" stroke="url(#steelSpecular)" stroke-width="2" opacity="0.8"/>
+
+      <!-- 3D Rolled Silver & Emerald Acanthus Curl (Mid-Left) -->
+      <path d="M 208 456
+               C 158 460, 128 498, 138 544
+               C 146 582, 192 594, 214 568
+               C 232 548, 218 518, 194 524
+               C 178 528, 180 548, 194 548"
+            fill="none" stroke="url(#forgedSteel)" stroke-width="15"/>
+      <path d="M 208 456
+               C 158 460, 128 498, 138 544
+               C 146 582, 192 594, 214 568"
+            fill="none" stroke="#064e3b" stroke-width="6"/>
+      <path d="M 206 452 C 156 456, 124 494, 134 540"
+            fill="none" stroke="#ffffff" stroke-width="1.4" opacity="0.75"/>
+
+      <!-- Lower Left Emerald & Silver Tapered Tendrils -->
+      <path d="M 204 594
+               C 166 636, 156 694, 182 742
+               C 188 712, 202 688, 222 674
+               C 208 706, 210 742, 226 766
+               C 238 726, 248 684, 244 644 Z"
+            fill="url(#velvetEmerald)"/>
+      <path d="M 216 612 C 192 646, 188 684, 202 716 C 212 688, 224 666, 236 650 Z"
+            fill="url(#forgedSteel)"/>
+
+      <!-- RIGHT BAROQUE MANTLING (Mirrored) -->
+      <!-- Upper Embossed Silver Acanthus Foliage -->
+      <path d="M 516 212
+               C 562 172, 626 166, 676 202
+               C 646 196, 620 204, 602 218
+               C 642 212, 678 228, 698 258
+               C 654 246, 610 250, 572 268 Z"
+            fill="url(#forgedSteel)"/>
+      <path d="M 544 218 C 584 196, 626 192, 662 202 M 566 244 C 608 234, 648 238, 682 252"
+            fill="none" stroke="#ffffff" stroke-width="1.3" opacity="0.75"/>
+
+      <!-- Deep Emerald Velvet Under-Folds (Right) -->
+      <path d="M 474 204
+               C 528 214, 574 246, 594 292
+               C 558 294, 520 286, 486 266 Z"
+            fill="url(#velvetEmeraldFold)"/>
+      <path d="M 620 270
+               C 658 286, 676 326, 666 366
+               C 648 340, 624 326, 596 322 Z"
+            fill="url(#velvetEmeraldFold)"/>
+
+      <!-- Lush Sculpted Emerald Velvet Plumes (Right) -->
+      <path d="M 466 176
+               C 536 182, 594 216, 620 268
+               C 648 240, 690 246, 710 286
+               C 732 326, 724 378, 702 406
+               C 712 384, 708 362, 692 352
+               C 712 386, 710 428, 686 456
+               C 676 430, 660 416, 640 412
+               C 656 440, 654 476, 634 500
+               C 622 466, 602 436, 574 420
+               C 596 388, 598 344, 572 314
+               C 538 324, 496 318, 464 294 Z"
+            fill="url(#velvetEmerald)"/>
+
+      <!-- Silver Embroidery Trim Along Velvet Plume Edges (Right) -->
+      <path d="M 620 268 C 648 240, 690 246, 710 286 C 728 320, 724 362, 708 392"
+            fill="none" stroke="url(#steelSpecular)" stroke-width="2.4" opacity="0.85"/>
+      <path d="M 692 352 C 710 384, 708 424, 686 452"
+            fill="none" stroke="url(#steelSpecular)" stroke-width="2" opacity="0.8"/>
+
+      <!-- 3D Rolled Silver & Emerald Acanthus Curl (Mid-Right) -->
+      <path d="M 592 456
+               C 642 460, 672 498, 662 544
+               C 654 582, 608 594, 586 568
+               C 568 548, 582 518, 606 524
+               C 622 528, 620 548, 606 548"
+            fill="none" stroke="url(#forgedSteel)" stroke-width="15"/>
+      <path d="M 592 456
+               C 642 460, 672 498, 662 544
+               C 654 582, 608 594, 586 568"
+            fill="none" stroke="#064e3b" stroke-width="6"/>
+      <path d="M 594 452 C 644 456, 676 494, 666 540"
+            fill="none" stroke="#ffffff" stroke-width="1.4" opacity="0.75"/>
+
+      <!-- Lower Right Emerald & Silver Tapered Tendrils -->
+      <path d="M 596 594
+               C 634 636, 644 694, 618 742
+               C 612 712, 598 688, 578 674
+               C 592 706, 590 742, 574 766
+               C 562 726, 552 684, 556 644 Z"
+            fill="url(#velvetEmerald)"/>
+      <path d="M 584 612 C 608 646, 612 684, 598 716 C 588 688, 576 666, 564 650 Z"
+            fill="url(#forgedSteel)"/>
+    </g>
+
+    <!-- =================================================================== -->
+    <!-- FORGED STEEL KNIGHT CLOSE-HELM, SILK TORSE & COILED SERPENT CREST   -->
+    <!-- =================================================================== -->
+    <g filter="url(#reliefShadow)" stroke="#03170e" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+
+      <!-- Sculpted Forged Silver Crest Serpent Coiled Above Helm -->
+      <g transform="translate(402 104)">
+        <!-- Coiled Serpent Body & Tail -->
+        <path d="M -38 30
+                 C -22 24, -6 26, 12 20
+                 C 28 14, 34 0, 20 -8
+                 C 6 -16, -12 -6, -8 -22
+                 C -4 -34, 14 -38, 26 -30
+                 C 32 -26, 32 -18, 22 -18
+                 C 14 -18, 12 -24, 6 -22
+                 C 0 -20, 4 -12, 18 -8
+                 C 38 -2, 42 18, 24 28
+                 C 6 36, -20 34, -38 30 Z"
+              fill="url(#silverSerpentMain)"/>
+        <!-- Serpent Head & Forked Tongue -->
+        <path d="M 24 -32 L 38 -26 L 34 -18 L 20 -20 Z" fill="url(#silverSerpentMain)"/>
+        <path d="M 38 -22 L 48 -24 M 44 -23 L 49 -19" fill="none" stroke="#dc2626" stroke-width="1.6"/>
+        <circle cx="30" cy="-26" r="1.8" fill="#dc2626" stroke="none"/>
+        <!-- Specular Ridge -->
+        <path d="M -4 -22 C 0 -32, 14 -35, 24 -28" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.8"/>
+      </g>
+
+      <!-- Twisted Silk Torse Wreath (Crimson, Emerald & Silver) -->
+      <g>
+        <path d="M 338 144 C 364 126, 436 126, 466 144 C 472 152, 466 166, 452 166 C 418 154, 382 154, 348 166 C 334 166, 330 152, 338 144 Z"
+              fill="url(#steelSpecular)"/>
+        <!-- Rounded Silk Plait Segments -->
+        <path d="M 348 140 C 366 135, 380 148, 374 162 L 348 164 C 342 155, 342 144, 348 140 Z"
+              fill="url(#crimsonSilk)"/>
+        <path d="M 376 134 C 396 131, 410 145, 404 159 L 374 161 C 378 150, 376 138, 376 134 Z"
+              fill="url(#steelSpecular)"/>
+        <path d="M 406 134 C 424 135, 436 148, 430 161 L 404 159 C 408 148, 406 138, 406 134 Z"
+              fill="url(#velvetEmerald)"/>
+        <path d="M 432 139 C 448 142, 460 154, 454 164 L 430 162 C 434 152, 432 143, 432 139 Z"
+              fill="url(#crimsonSilk)"/>
+      </g>
+
+      <!-- Forged Steel Knight Close-Helm -->
+      <!-- Skull Dome with Specular Ridge -->
+      <path d="M 346 166
+               C 366 152, 420 152, 440 170
+               L 448 202
+               L 342 206 Z"
+            fill="url(#forgedSteel)"/>
+      <path d="M 366 158 C 384 154, 408 156, 424 166"
+            fill="none" stroke="#ffffff" stroke-width="1.8" opacity="0.7"/>
+
+      <!-- Angular Pointed Visor & Shadowed Breathing Slits -->
+      <path d="M 340 206
+               L 320 234
+               L 348 256
+               L 416 250
+               L 426 206 Z"
+            fill="url(#steelSpecular)"/>
+      <path d="M 352 214 L 424 210 L 416 250 L 348 256 Z"
+            fill="url(#steelShadowSide)" opacity="0.55" stroke="none"/>
+      <!-- Recessed Eye Visor Slit -->
+      <path d="M 336 208 L 386 212 L 382 221 L 332 217 Z"
+            fill="#090d16"/>
+      <!-- Center Visor Keel & Highlight -->
+      <line x1="348" y1="220" x2="348" y2="254" stroke="#090d16" stroke-width="2.6"/>
+      <line x1="345" y1="221" x2="345" y2="252" stroke="#ffffff" stroke-width="1.2" opacity="0.7"/>
+
+      <!-- Perforated Breathing Holes & Side Gill Louvers -->
+      <g fill="#090d16" stroke="none">
+        <circle cx="364" cy="227" r="2.3"/>
+        <circle cx="375" cy="227" r="2.3"/>
+        <circle cx="386" cy="226" r="2.3"/>
+        <circle cx="364" cy="236" r="2.3"/>
+        <circle cx="375" cy="236" r="2.3"/>
+        <circle cx="386" cy="235" r="2.3"/>
+        <rect x="400" y="216" width="14" height="3.2" rx="1.5"/>
+        <rect x="399" y="223" width="14" height="3.2" rx="1.5"/>
+        <rect x="398" y="230" width="14" height="3.2" rx="1.5"/>
+        <rect x="397" y="237" width="14" height="3.2" rx="1.5"/>
+      </g>
+
+      <!-- Side Hinge Plate & Silver Rivet -->
+      <rect x="414" y="202" width="24" height="28" rx="4" fill="url(#steelShadowSide)"/>
+      <circle cx="426" cy="216" r="4.5" fill="url(#forgedSteel)"/>
+
+      <!-- Sculpted Gorget / Neck Armor with Engraved Fleur-de-Lis -->
+      <path d="M 340 258
+               L 414 252
+               L 434 306
+               L 368 358
+               L 328 314 Z"
+            fill="url(#forgedSteel)"/>
+      <path d="M 380 256 L 414 252 L 434 306 L 368 358 Z"
+            fill="url(#steelShadowSide)" opacity="0.5" stroke="none"/>
+      <!-- Gorget Edge Rivets -->
+      <circle cx="338" cy="312" r="2.4" fill="url(#forgedSteel)" stroke="none"/>
+      <circle cx="422" cy="304" r="2.4" fill="url(#forgedSteel)" stroke="none"/>
+      <!-- Engraved Fleur-de-Lis -->
+      <path d="M 360 296 C 360 284, 366 278, 366 296 C 366 278, 372 284, 372 296 M 350 302 Q 366 298, 382 302 M 366 286 L 366 324"
+            fill="none" stroke="#0f172a" stroke-width="2.6"/>
+      <path d="M 365 286 L 365 323 M 350 301 L 381 301"
+            fill="none" stroke="#ffffff" stroke-width="1" opacity="0.65"/>
+    </g>
+
+    <!-- =================================================================== -->
+    <!-- BEVELED FORGED SILVER HEATER SHIELD & CLOISONNÉ EMERALD ENAMEL      -->
+    <!-- =================================================================== -->
+    <g>
+      <!-- Outer Forged Silver Shield Frame -->
+      <path d="M 222 336
+               Q 311 318, 400 318
+               Q 489 318, 578 336
+               L 578 502
+               C 578 632, 492 724, 400 772
+               C 308 724, 222 632, 222 502 Z"
+            fill="url(#forgedSteel)" stroke="#03170e" stroke-width="3"/>
+
+      <!-- Outer Silver Rim Specular Highlight -->
+      <path d="M 226 340
+               Q 313 322, 400 322
+               Q 487 322, 574 340
+               L 574 500
+               C 574 628, 490 718, 400 766
+               C 310 718, 226 628, 226 500 Z"
+            fill="none" stroke="#ffffff" stroke-width="1.5" opacity="0.75"/>
+
+      <!-- Recessed Shadowed Bevel Channel -->
+      <path d="M 238 352
+               Q 319 336, 400 336
+               Q 481 336, 562 352
+               L 562 500
+               C 562 618, 484 702, 400 746
+               C 316 702, 238 618, 238 500 Z"
+            fill="#03170e"/>
+
+      <!-- Deep Cloisonné Emerald Enamel Shield Field (Clipped) -->
+      <g clip-path="url(#enamelShieldClip)">
+        <rect x="240" y="340" width="320" height="400" fill="url(#enamelEmerald)"/>
+        <!-- Fine Guilloché Enamel Micro-Engraving -->
+        <rect x="240" y="340" width="320" height="400" fill="url(#guillocheEmerald)"/>
+      </g>
+
+      <!-- Inner Recessed Enamel Lip Shadow -->
+      <path d="M 244 358
+               Q 322 342, 400 342
+               Q 478 342, 556 358
+               L 556 498
+               C 556 612, 480 692, 400 736
+               C 320 692, 244 612, 244 498 Z"
+            fill="none" stroke="#02170e" stroke-width="2.4" filter="url(#innerCrevice)"/>
+
+      <!-- =============================================================== -->
+      <!-- SCULPTED 3D COILED SILVER SERPENT (High-Relief Metallic Emboss) -->
+      <!-- =============================================================== -->
+      <g filter="url(#reliefShadow)" stroke="#03170e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+
+        <!-- Back / Inner Coil Loop & Tail Tip (Passing Behind & Curling Right) -->
+        <path d="M 454 416
+                 C 432 426, 434 458, 452 490
+                 C 472 524, 488 564, 456 594
+                 C 426 620, 376 604, 374 568
+                 C 372 536, 408 518, 444 532
+                 C 476 544, 496 582, 474 624
+                 C 452 666, 384 684, 336 654
+                 C 294 628, 286 568, 316 510
+                 C 340 464, 374 434, 372 414
+                 C 370 398, 352 396, 336 404
+                 L 298 416
+                 L 294 402
+                 C 314 384, 344 374, 372 378
+                 C 402 382, 416 406, 410 436
+                 C 404 468, 368 498, 348 538
+                 C 328 578, 336 622, 372 640
+                 C 408 658, 456 642, 466 606
+                 C 474 578, 454 558, 428 552
+                 C 404 546, 394 562, 398 576
+                 C 402 590, 424 596, 442 582
+                 C 462 566, 452 532, 434 498
+                 C 416 464, 418 424, 454 416 Z"
+              fill="url(#silverSerpentMain)"/>
+
+        <!-- Ventral Belly Plate Banding Along Serpent Body -->
+        <g fill="none" stroke="#334155" stroke-width="1.8" opacity="0.75">
+          <!-- Upper Neck Scales -->
+          <path d="M 380 418 Q 394 422, 406 416"/>
+          <path d="M 376 432 Q 392 436, 405 430"/>
+          <path d="M 368 446 Q 384 452, 398 446"/>
+          <path d="M 358 460 Q 374 468, 388 462"/>
+          <path d="M 346 474 Q 362 484, 376 478"/>
+          <path d="M 334 490 Q 350 500, 364 494"/>
+          <path d="M 322 508 Q 338 518, 352 512"/>
+          <!-- Lower Outer Curve Scales -->
+          <path d="M 310 528 Q 326 538, 342 534"/>
+          <path d="M 302 550 Q 318 558, 336 554"/>
+          <path d="M 298 574 Q 316 580, 334 574"/>
+          <path d="M 302 598 Q 320 602, 338 594"/>
+          <path d="M 312 622 Q 330 622, 348 612"/>
+          <path d="M 328 642 Q 346 638, 362 626"/>
+          <path d="M 350 658 Q 366 650, 380 638"/>
+          <path d="M 376 666 Q 390 656, 402 642"/>
+          <path d="M 404 666 Q 416 654, 424 640"/>
+          <path d="M 432 658 Q 440 644, 444 630"/>
+          <path d="M 456 642 Q 460 628, 460 614"/>
+          <!-- Inner Loop Scales -->
+          <path d="M 398 584 Q 408 574, 416 562"/>
+          <path d="M 418 590 Q 426 578, 430 564"/>
+          <path d="M 440 584 Q 444 572, 444 558"/>
+          <!-- Rising Tail Scales -->
+          <path d="M 442 496 Q 454 492, 464 484"/>
+          <path d="M 434 478 Q 446 474, 456 466"/>
+          <path d="M 428 460 Q 440 456, 448 448"/>
+          <path d="M 430 442 Q 440 440, 446 434"/>
+        </g>
+
+        <!-- Specular Metallic Edge Highlights Along Coils -->
+        <path d="M 398 394 C 412 414, 402 448, 376 482 C 348 518, 326 562, 338 604 C 350 642, 406 656, 448 628"
+              fill="none" stroke="#ffffff" stroke-width="1.6" opacity="0.75"/>
+        <path d="M 448 424 C 436 442, 446 474, 464 508 C 480 538, 486 572, 464 596"
+              fill="none" stroke="#ffffff" stroke-width="1.4" opacity="0.7"/>
+
+        <!-- Sculpted Viper Head (Facing Left with Open Jaw & Fangs) -->
+        <g>
+          <!-- Lower Jaw -->
+          <path d="M 342 406 L 302 418 L 306 426 L 348 418 Z"
+                fill="url(#silverSerpentBelly)"/>
+          <!-- Forked Crimson Venom Tongue -->
+          <path d="M 310 418 C 296 422, 286 428, 276 426 M 286 426 L 278 434"
+                fill="none" stroke="#dc2626" stroke-width="2.4"/>
+
+          <!-- Upper Viper Skull & Brow Ridge -->
+          <path d="M 374 388
+                   C 358 376, 330 376, 310 388
+                   C 298 394, 290 402, 294 408
+                   C 304 410, 322 408, 342 406
+                   C 356 406, 368 402, 374 388 Z"
+                fill="url(#silverSerpentMain)"/>
+          <!-- Skull Specular Highlight -->
+          <path d="M 362 384 C 346 378, 324 380, 306 390"
+                fill="none" stroke="#ffffff" stroke-width="1.4" opacity="0.8"/>
+
+          <!-- Ivory Venom Fangs -->
+          <polygon points="304,408 302,418 308,408" fill="#ffffff" stroke="none"/>
+          <polygon points="312,408 310,416 316,408" fill="#ffffff" stroke="none"/>
+
+          <!-- Fierce Ruby-Red Viper Eye with Slit Pupil -->
+          <ellipse cx="328" cy="394" rx="5.5" ry="3.5" fill="#dc2626" stroke="#03170e" stroke-width="1.4"/>
+          <line x1="328" y1="391" x2="328" y2="397" stroke="#03170e" stroke-width="1.5"/>
+          <circle cx="326.5" cy="393" r="1" fill="#ffffff" stroke="none"/>
+
+          <!-- Nostril Pit -->
+          <circle cx="302" cy="398" r="1.6" fill="#03170e" stroke="none"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- =================================================================== -->
+    <!-- THREE-DIMENSIONAL CURVED ANTIQUE GOLD SCROLL BANNER ("SLYTHERIN")   -->
+    <!-- =================================================================== -->
+    <g filter="url(#reliefShadow)" stroke="#03170e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+
+      <!-- Deep Emerald/Obsidian Ribbon Shadow Backing -->
+      <path d="M 218 730
+               C 180 750, 170 790, 200 818
+               L 210 802
+               C 248 850, 326 870, 400 870
+               C 474 870, 552 850, 590 802
+               L 600 818
+               C 630 790, 620 750, 582 730
+               L 554 758
+               C 514 792, 456 808, 400 808
+               C 344 808, 286 792, 246 758 Z"
+            fill="#03170e"/>
+
+      <!-- Left & Right Curling Ribbon Under-Folds -->
+      <path d="M 246 758
+               C 208 748, 180 774, 198 810
+               L 228 798
+               C 228 778, 240 768, 260 770 Z"
+            fill="url(#goldRibbonBackFold)"/>
+      <path d="M 554 758
+               C 592 748, 620 774, 602 810
+               L 572 798
+               C 572 778, 560 768, 540 770 Z"
+            fill="url(#goldRibbonBackFold)"/>
+
+      <!-- Main Cylindrical Burnished Gold U-Banner -->
+      <path d="M 240 772
+               C 286 810, 344 828, 400 828
+               C 456 828, 514 810, 560 772
+               L 600 828
+               C 548 878, 472 898, 400 898
+               C 328 898, 252 878, 200 828 Z"
+            fill="url(#goldRibbonCylindrical)"/>
+
+      <!-- Embossed Inner Gold Rim Bevel -->
+      <path d="M 243 781
+               C 289 818, 344 836, 400 836
+               C 456 836, 511 818, 557 781
+               L 588 824
+               C 539 870, 468 888, 400 888
+               C 332 888, 261 870, 212 824 Z"
+            fill="none" stroke="#fefce8" stroke-width="1.4" opacity="0.8"/>
+
+      <!-- Engraved Serif Lettering ("SLYTHERIN") with Chiseled Highlight -->
+      <path id="slythProArc" d="M 216 820 C 276 874, 340 882, 400 882 C 460 882, 524 874, 584 820" fill="none"/>
+      <path id="slythProArcHighlight" d="M 216 821.5 C 276 875.5, 340 883.5, 400 883.5 C 460 883.5, 524 875.5, 584 821.5" fill="none"/>
+
+      <!-- Specular Bevel Underlay -->
+      <text font-family="Georgia, 'Times New Roman', serif"
+            font-size="40"
+            font-weight="bold"
+            letter-spacing="4"
+            fill="#fefce8"
+            opacity="0.7"
+            text-anchor="middle">
+        <textPath href="#slythProArcHighlight" startOffset="50%">SLYTHERIN</textPath>
+      </text>
+
+      <!-- Deep Engraved Dark Lettering -->
+      <text font-family="Georgia, 'Times New Roman', serif"
+            font-size="40"
+            font-weight="bold"
+            letter-spacing="4"
+            fill="#03170e"
+            text-anchor="middle">
+        <textPath href="#slythProArc" startOffset="50%">SLYTHERIN</textPath>
+      </text>
+    </g>
+
+  </g>
+</svg>

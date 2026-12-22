@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 840" width="600" height="840">
+  <defs>
+    <!-- Cosmic Indigo & Midnight Purple Background -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b061d"/>
+      <stop offset="45%" stop-color="#190e38"/>
+      <stop offset="80%" stop-color="#12143a"/>
+      <stop offset="100%" stop-color="#070a1c"/>
+    </linearGradient>
+
+    <!-- Nebula Glows -->
+    <radialGradient id="nebulaPurple" cx="30%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.38"/>
+      <stop offset="55%" stop-color="#5b21b6" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#5b21b6" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="nebulaCyan" cx="72%" cy="62%" r="50%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.32"/>
+      <stop offset="60%" stop-color="#0284c7" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="centerVignette" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#1e1b4b" stop-opacity="0.25"/>
+      <stop offset="75%" stop-color="#090518" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#050310" stop-opacity="0.88"/>
+    </radialGradient>
+
+    <!-- Antique Metallic Gold Gradient -->
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="28%" stop-color="#d97706"/>
+      <stop offset="55%" stop-color="#fde047"/>
+      <stop offset="82%" stop-color="#b45309"/>
+      <stop offset="100%" stop-color="#fef9c3"/>
+    </linearGradient>
+
+    <linearGradient id="goldSoft" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#fde68a" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#d97706" stop-opacity="0.35"/>
+    </linearGradient>
+
+    <!-- Reusable 4-Point Sparkle -->
+    <path id="sparkle" d="M0-16 Q0 0 16 0 Q0 0 0 16 Q0 0-16 0 Q0 0 0-16Z" fill="#fef9c3"/>
+
+    <!-- Ornate Filigree Corner Motif (Top-Left, mirrored for other 3 corners) -->
+    <g id="cornerFiligree">
+      <!-- Outer corner frame brackets -->
+      <path d="M 22 135 L 22 42 Q 22 22 42 22 L 135 22" fill="none" stroke="url(#goldGrad)" stroke-width="2.2"/>
+      <path d="M 30 125 L 30 48 Q 30 30 48 30 L 125 30" fill="none" stroke="url(#goldGrad)" stroke-width="1.1"/>
+      <!-- Corner crescent moon & star emblem -->
+      <circle cx="56" cy="56" r="24" fill="none" stroke="url(#goldGrad)" stroke-width="1.2"/>
+      <path d="M 62 43 A 14 14 0 1 0 62 69 A 11 11 0 1 1 62 43 Z" fill="url(#goldGrad)"/>
+      <!-- Filigree scroll curves -->
+      <path d="M 30 95 C 55 95, 65 75, 85 75 C 102 75, 108 92, 95 100 C 84 106, 75 94, 84 86" fill="none" stroke="url(#goldGrad)" stroke-width="1.4" stroke-linecap="round"/>
+      <path d="M 95 30 C 95 55, 75 65, 75 85 C 75 102, 92 108, 100 95 C 106 84, 94 75, 86 84" fill="none" stroke="url(#goldGrad)" stroke-width="1.4" stroke-linecap="round"/>
+      <!-- Corner diamond finial -->
+      <polygon points="96,96 104,92 100,100 92,104" fill="url(#goldGrad)"/>
+      <circle cx="38" cy="38" r="3" fill="url(#goldGrad)"/>
+    </g>
+
+    <!-- Edge Midpoint Diamond Ornament -->
+    <g id="edgeDiamond">
+      <polygon points="0,-12 7,0 0,12 -7,0" fill="#130a2a" stroke="url(#goldGrad)" stroke-width="1.6"/>
+      <polygon points="0,-5 3,0 0,5 -3,0" fill="url(#goldGrad)"/>
+      <path d="M -38 0 Q -18 -10 -7 0 Q -18 10 -38 0 Z" fill="none" stroke="url(#goldGrad)" stroke-width="1.2"/>
+      <path d="M 38 0 Q 18 -10 7 0 Q 18 10 38 0 Z" fill="none" stroke="url(#goldGrad)" stroke-width="1.2"/>
+    </g>
+  </defs>
+
+  <!-- Base Card Surface -->
+  <rect width="600" height="840" rx="26" fill="url(#bgGrad)"/>
+  <rect width="600" height="840" rx="26" fill="url(#nebulaPurple)"/>
+  <rect width="600" height="840" rx="26" fill="url(#nebulaCyan)"/>
+
+  <!-- Flowing Cosmic Aurora Ribbons -->
+  <path d="M 60 260 C 160 140, 420 150, 510 290 C 560 370, 490 540, 380 610 C 260 685, 110 610, 95 470"
+        fill="none" stroke="#a855f7" stroke-opacity="0.18" stroke-width="28" stroke-linecap="round"/>
+  <path d="M 520 550 C 410 670, 170 660, 95 510 C 45 410, 120 250, 240 195"
+        fill="none" stroke="#22d3ee" stroke-opacity="0.14" stroke-width="22" stroke-linecap="round"/>
+
+  <!-- Vignette Depth -->
+  <rect width="600" height="840" rx="26" fill="url(#centerVignette)"/>
+
+  <!-- Central Arcane Astrolabe / Sacred Geometry Ring -->
+  <g transform="translate(300 420)">
+    <!-- Outer concentric rings -->
+    <circle r="196" fill="none" stroke="url(#goldSoft)" stroke-width="1.2"/>
+    <circle r="184" fill="none" stroke="url(#goldSoft)" stroke-width="0.9" stroke-dasharray="4 6"/>
+    <circle r="158" fill="none" stroke="url(#goldSoft)" stroke-width="1.4"/>
+    <circle r="146" fill="none" stroke="url(#goldSoft)" stroke-width="0.8"/>
+
+    <!-- Cardinal & Diagonal Planetary Nodes -->
+    <g stroke="url(#goldSoft)" stroke-width="1.1" fill="#130a2a">
+      <!-- Top, Bottom, Left, Right nodes -->
+      <circle cx="0" cy="-171" r="24" fill="none"/>
+      <circle cx="0" cy="-171" r="6" fill="url(#goldGrad)"/>
+      <circle cx="0" cy="171" r="24" fill="none"/>
+      <circle cx="0" cy="171" r="6" fill="url(#goldGrad)"/>
+      <circle cx="-171" cy="0" r="24" fill="none"/>
+      <circle cx="-171" cy="0" r="6" fill="url(#goldGrad)"/>
+      <circle cx="171" cy="0" r="24" fill="none"/>
+      <circle cx="171" cy="0" r="6" fill="url(#goldGrad)"/>
+
+      <!-- 45-degree diagonal smaller nodes -->
+      <circle cx="121" cy="-121" r="14" fill="none"/>
+      <circle cx="121" cy="-121" r="3.5" fill="url(#goldGrad)"/>
+      <circle cx="-121" cy="-121" r="14" fill="none"/>
+      <circle cx="-121" cy="-121" r="3.5" fill="url(#goldGrad)"/>
+      <circle cx="121" cy="121" r="14" fill="none"/>
+      <circle cx="121" cy="121" r="3.5" fill="url(#goldGrad)"/>
+      <circle cx="-121" cy="121" r="14" fill="none"/>
+      <circle cx="-121" cy="121" r="3.5" fill="url(#goldGrad)"/>
+    </g>
+
+    <!-- Subtle Octagram / Sacred Geometry Lines -->
+    <polygon points="0,-146 103,-103 146,0 103,103 0,146 -103,103 -146,0 -103,-103"
+             fill="none" stroke="#fde68a" stroke-opacity="0.16" stroke-width="0.9"/>
+    <rect x="-103" y="-103" width="206" height="206"
+          fill="none" stroke="#fde68a" stroke-opacity="0.14" stroke-width="0.9"/>
+    <rect x="-103" y="-103" width="206" height="206" transform="rotate(45)"
+          fill="none" stroke="#fde68a" stroke-opacity="0.14" stroke-width="0.9"/>
+  </g>
+
+  <!-- Outer & Inner Border Lines -->
+  <rect x="22" y="22" width="556" height="796" rx="18" fill="none" stroke="url(#goldGrad)" stroke-width="2"/>
+  <rect x="30" y="30" width="540" height="780" rx="14" fill="none" stroke="url(#goldGrad)" stroke-width="0.9" stroke-opacity="0.75"/>
+
+  <!-- Four Mirrored Ornate Filigree Corners -->
+  <use href="#cornerFiligree"/>
+  <use href="#cornerFiligree" transform="translate(600 0) scale(-1 1)"/>
+  <use href="#cornerFiligree" transform="translate(0 840) scale(1 -1)"/>
+  <use href="#cornerFiligree" transform="translate(600 840) scale(-1 -1)"/>
+
+  <!-- Four Edge Midpoint Ornaments -->
+  <use href="#edgeDiamond" transform="translate(300 22)"/>
+  <use href="#edgeDiamond" transform="translate(300 818)"/>
+  <use href="#edgeDiamond" transform="translate(22 420) rotate(90)"/>
+  <use href="#edgeDiamond" transform="translate(578 420) rotate(90)"/>
+
+  <!-- Glowing Four-Point Stars -->
+  <use href="#sparkle" transform="translate(115 190) scale(0.95)" opacity="0.95"/>
+  <use href="#sparkle" transform="translate(475 215) scale(0.8)" opacity="0.9"/>
+  <use href="#sparkle" transform="translate(465 650) scale(1.05)" opacity="0.95"/>
+  <use href="#sparkle" transform="translate(135 630) scale(0.75)" opacity="0.85"/>
+  <use href="#sparkle" transform="translate(215 130) scale(0.5)" opacity="0.75"/>
+  <use href="#sparkle" transform="translate(390 715) scale(0.55)" opacity="0.8"/>
+
+  <!-- Stardust Specks -->
+  <g fill="#fef3c7">
+    <circle cx="155" cy="145" r="1.8" opacity="0.8"/>
+    <circle cx="430" cy="155" r="1.5" opacity="0.7"/>
+    <circle cx="515" cy="310" r="2" opacity="0.75"/>
+    <circle cx="88" cy="340" r="1.6" opacity="0.7"/>
+    <circle cx="95" cy="520" r="2.2" opacity="0.85"/>
+    <circle cx="505" cy="545" r="1.7" opacity="0.75"/>
+    <circle cx="195" cy="705" r="1.9" opacity="0.8"/>
+    <circle cx="425" cy="690" r="1.4" opacity="0.65"/>
+    <circle cx="255" cy="215" r="1.3" opacity="0.6"/>
+    <circle cx="355" cy="625" r="1.5" opacity="0.7"/>
+  </g>
+</svg>

@@ -1,0 +1,651 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 940" width="800" height="940">
+  <defs>
+    <!-- Soft Studio Drop Shadows & Ambient Occlusion -->
+    <filter id="masterDropShadow" x="-15%" y="-10%" width="130%" height="125%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#0d0902" flood-opacity="0.65"/>
+    </filter>
+    <filter id="reliefShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="2" dy="6" stdDeviation="4.5" flood-color="#140d03" flood-opacity="0.6"/>
+    </filter>
+    <filter id="innerCrevice" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#000000" flood-opacity="0.55"/>
+    </filter>
+
+    <!-- Realistic Forged Steel & Brushed Armor Gradients -->
+    <linearGradient id="forgedSteel" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="16%" stop-color="#cbd5e1"/>
+      <stop offset="36%" stop-color="#64748b"/>
+      <stop offset="54%" stop-color="#e2e8f0"/>
+      <stop offset="76%" stop-color="#334155"/>
+      <stop offset="92%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+
+    <linearGradient id="steelSpecular" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="28%" stop-color="#cbd5e1"/>
+      <stop offset="68%" stop-color="#475569"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+
+    <linearGradient id="steelShadowSide" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="50%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#090d16"/>
+    </linearGradient>
+
+    <!-- Antique Burnished Gold & Honey Brass Gradients -->
+    <linearGradient id="antiqueGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef9c3"/>
+      <stop offset="18%" stop-color="#f59e0b"/>
+      <stop offset="38%" stop-color="#fde047"/>
+      <stop offset="58%" stop-color="#92400e"/>
+      <stop offset="80%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#451a03"/>
+    </linearGradient>
+
+    <linearGradient id="goldHighlightEdge" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fefce8"/>
+      <stop offset="45%" stop-color="#eab308"/>
+      <stop offset="100%" stop-color="#78350f"/>
+    </linearGradient>
+
+    <linearGradient id="goldRibbonCylindrical" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5c2806"/>
+      <stop offset="14%" stop-color="#b45309"/>
+      <stop offset="32%" stop-color="#f59e0b"/>
+      <stop offset="50%" stop-color="#fde047"/>
+      <stop offset="68%" stop-color="#f59e0b"/>
+      <stop offset="86%" stop-color="#b45309"/>
+      <stop offset="100%" stop-color="#5c2806"/>
+    </linearGradient>
+
+    <linearGradient id="goldRibbonBackFold" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3b1702"/>
+      <stop offset="55%" stop-color="#78350f"/>
+      <stop offset="100%" stop-color="#270e01"/>
+    </linearGradient>
+
+    <!-- Lush Obsidian Velvet & Charcoal Silk Mantling Gradients -->
+    <linearGradient id="velvetObsidian" x1="10%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0%" stop-color="#4b5563"/>
+      <stop offset="28%" stop-color="#1f2937"/>
+      <stop offset="68%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#030712"/>
+    </linearGradient>
+
+    <linearGradient id="velvetObsidianFold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1f2937"/>
+      <stop offset="55%" stop-color="#090d16"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </linearGradient>
+
+    <!-- Sculpted Silver & Obsidian Badger Metallic Relief Gradients -->
+    <linearGradient id="badgerSilverFur" x1="15%" y1="5%" x2="85%" y2="95%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="25%" stop-color="#e2e8f0"/>
+      <stop offset="55%" stop-color="#94a3b8"/>
+      <stop offset="82%" stop-color="#475569"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+
+    <linearGradient id="badgerDarkCoat" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#374151"/>
+      <stop offset="40%" stop-color="#111827"/>
+      <stop offset="85%" stop-color="#030712"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </linearGradient>
+
+    <!-- Cloisonné Canary Gold & Jet Black Enamel Shield Gradients -->
+    <radialGradient id="enamelCanary" cx="46%" cy="38%" r="68%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="48%" stop-color="#eab308"/>
+      <stop offset="85%" stop-color="#ca8a04"/>
+      <stop offset="100%" stop-color="#713f12"/>
+    </radialGradient>
+
+    <linearGradient id="enamelJetStripe" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#27272a"/>
+      <stop offset="50%" stop-color="#09090b"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </linearGradient>
+
+    <!-- Crimson & Gold Torse Silk -->
+    <linearGradient id="crimsonSilk" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f87171"/>
+      <stop offset="45%" stop-color="#b91c1c"/>
+      <stop offset="100%" stop-color="#450a0a"/>
+    </linearGradient>
+
+    <!-- Fine Engraved Guilloché Enamel Micro-Texture -->
+    <pattern id="guillocheHoney" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 12 0 L 24 12 L 12 24 L 0 12 Z" fill="none" stroke="#713f12" stroke-width="0.5" stroke-opacity="0.16"/>
+      <path d="M 0 0 L 24 24 M 24 0 L 0 24" stroke="#ffffff" stroke-width="0.35" stroke-opacity="0.12"/>
+    </pattern>
+
+    <!-- Shield Enamel Clip Path -->
+    <clipPath id="enamelShieldClip">
+      <path d="M 244 358
+               Q 322 342, 400 342
+               Q 478 342, 556 358
+               L 556 498
+               C 556 612, 480 692, 400 736
+               C 320 692, 244 612, 244 498 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Main Realistic 3D Hufflepuff Heraldic Crest Assembly (No Sticker Border) -->
+  <g filter="url(#masterDropShadow)">
+
+    <!-- =================================================================== -->
+    <!-- SCULPTED BAROQUE OBSIDIAN VELVET & GOLD ACANTHUS MANTLING           -->
+    <!-- =================================================================== -->
+    <g stroke="#090703" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+
+      <!-- LEFT BAROQUE MANTLING -->
+      <!-- Upper Embossed Gold Acanthus Foliage -->
+      <path d="M 284 212
+               C 238 172, 174 166, 124 202
+               C 154 196, 180 204, 198 218
+               C 158 212, 122 228, 102 258
+               C 146 246, 190 250, 228 268 Z"
+            fill="url(#antiqueGold)"/>
+      <path d="M 256 218 C 216 196, 174 192, 138 202 M 234 244 C 192 234, 152 238, 118 252"
+            fill="none" stroke="#fefce8" stroke-width="1.3" opacity="0.75"/>
+
+      <!-- Deep Obsidian Velvet Under-Folds (Left) -->
+      <path d="M 326 204
+               C 272 214, 226 246, 206 292
+               C 242 294, 280 286, 314 266 Z"
+            fill="url(#velvetObsidianFold)"/>
+      <path d="M 180 270
+               C 142 286, 124 326, 134 366
+               C 152 340, 176 326, 204 322 Z"
+            fill="url(#velvetObsidianFold)"/>
+
+      <!-- Lush Sculpted Obsidian & Gold-Edged Acanthus Plumes (Left) -->
+      <path d="M 334 176
+               C 264 182, 206 216, 180 268
+               C 152 240, 110 246, 90 286
+               C 68 326, 76 378, 98 406
+               C 88 384, 92 362, 108 352
+               C 88 386, 90 428, 114 456
+               C 124 430, 140 416, 160 412
+               C 144 440, 146 476, 166 500
+               C 178 466, 198 436, 226 420
+               C 204 388, 202 344, 228 314
+               C 262 324, 304 318, 336 294 Z"
+            fill="url(#velvetObsidian)"/>
+
+      <!-- Gold Embroidery Trim Along Velvet Plume Edges (Left) -->
+      <path d="M 180 268 C 152 240, 110 246, 90 286 C 72 320, 76 362, 92 392"
+            fill="none" stroke="url(#goldHighlightEdge)" stroke-width="2.6" opacity="0.9"/>
+      <path d="M 108 352 C 90 384, 92 424, 114 452"
+            fill="none" stroke="url(#goldHighlightEdge)" stroke-width="2.2" opacity="0.85"/>
+
+      <!-- 3D Rolled Gold & Obsidian Acanthus Curl (Mid-Left) -->
+      <path d="M 208 456
+               C 158 460, 128 498, 138 544
+               C 146 582, 192 594, 214 568
+               C 232 548, 218 518, 194 524
+               C 178 528, 180 548, 194 548"
+            fill="none" stroke="url(#antiqueGold)" stroke-width="15"/>
+      <path d="M 208 456
+               C 158 460, 128 498, 138 544
+               C 146 582, 192 594, 214 568"
+            fill="none" stroke="#111827" stroke-width="6"/>
+      <path d="M 206 452 C 156 456, 124 494, 134 540"
+            fill="none" stroke="#fefce8" stroke-width="1.4" opacity="0.75"/>
+
+      <!-- Lower Left Obsidian & Gold Tapered Tendrils -->
+      <path d="M 204 594
+               C 166 636, 156 694, 182 742
+               C 188 712, 202 688, 222 674
+               C 208 706, 210 742, 226 766
+               C 238 726, 248 684, 244 644 Z"
+            fill="url(#velvetObsidian)"/>
+      <path d="M 216 612 C 192 646, 188 684, 202 716 C 212 688, 224 666, 236 650 Z"
+            fill="url(#antiqueGold)"/>
+
+      <!-- RIGHT BAROQUE MANTLING (Mirrored) -->
+      <!-- Upper Embossed Gold Acanthus Foliage -->
+      <path d="M 516 212
+               C 562 172, 626 166, 676 202
+               C 646 196, 620 204, 602 218
+               C 642 212, 678 228, 698 258
+               C 654 246, 610 250, 572 268 Z"
+            fill="url(#antiqueGold)"/>
+      <path d="M 544 218 C 584 196, 626 192, 662 202 M 566 244 C 608 234, 648 238, 682 252"
+            fill="none" stroke="#fefce8" stroke-width="1.3" opacity="0.75"/>
+
+      <!-- Deep Obsidian Velvet Under-Folds (Right) -->
+      <path d="M 474 204
+               C 528 214, 574 246, 594 292
+               C 558 294, 520 286, 486 266 Z"
+            fill="url(#velvetObsidianFold)"/>
+      <path d="M 620 270
+               C 658 286, 676 326, 666 366
+               C 648 340, 624 326, 596 322 Z"
+            fill="url(#velvetObsidianFold)"/>
+
+      <!-- Lush Sculpted Obsidian & Gold-Edged Acanthus Plumes (Right) -->
+      <path d="M 466 176
+               C 536 182, 594 216, 620 268
+               C 648 240, 690 246, 710 286
+               C 732 326, 724 378, 702 406
+               C 712 384, 708 362, 692 352
+               C 712 386, 710 428, 686 456
+               C 676 430, 660 416, 640 412
+               C 656 440, 654 476, 634 500
+               C 622 466, 602 436, 574 420
+               C 596 388, 598 344, 572 314
+               C 538 324, 496 318, 464 294 Z"
+            fill="url(#velvetObsidian)"/>
+
+      <!-- Gold Embroidery Trim Along Velvet Plume Edges (Right) -->
+      <path d="M 620 268 C 648 240, 690 246, 710 286 C 728 320, 724 362, 708 392"
+            fill="none" stroke="url(#goldHighlightEdge)" stroke-width="2.6" opacity="0.9"/>
+      <path d="M 692 352 C 710 384, 708 424, 686 452"
+            fill="none" stroke="url(#goldHighlightEdge)" stroke-width="2.2" opacity="0.85"/>
+
+      <!-- 3D Rolled Gold & Obsidian Acanthus Curl (Mid-Right) -->
+      <path d="M 592 456
+               C 642 460, 672 498, 662 544
+               C 654 582, 608 594, 586 568
+               C 568 548, 582 518, 606 524
+               C 622 528, 620 548, 606 548"
+            fill="none" stroke="url(#antiqueGold)" stroke-width="15"/>
+      <path d="M 592 456
+               C 642 460, 672 498, 662 544
+               C 654 582, 608 594, 586 568"
+            fill="none" stroke="#111827" stroke-width="6"/>
+      <path d="M 594 452 C 644 456, 676 494, 666 540"
+            fill="none" stroke="#fefce8" stroke-width="1.4" opacity="0.75"/>
+
+      <!-- Lower Right Obsidian & Gold Tapered Tendrils -->
+      <path d="M 596 594
+               C 634 636, 644 694, 618 742
+               C 612 712, 598 688, 578 674
+               C 592 706, 590 742, 574 766
+               C 562 726, 552 684, 556 644 Z"
+            fill="url(#velvetObsidian)"/>
+      <path d="M 584 612 C 608 646, 612 684, 598 716 C 588 688, 576 666, 564 650 Z"
+            fill="url(#antiqueGold)"/>
+    </g>
+
+    <!-- =================================================================== -->
+    <!-- FORGED STEEL KNIGHT CLOSE-HELM, SILK TORSE & BADGER CREST STATUE    -->
+    <!-- =================================================================== -->
+    <g filter="url(#reliefShadow)" stroke="#090703" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+
+      <!-- Sculpted Forged Silver Badger Crest Perching Above Helm (Facing Left) -->
+      <g transform="translate(402 104)">
+        <!-- Badger Body & Tail -->
+        <path d="M -52 -16
+                 L -34 -22
+                 C -16 -24, 14 -24, 34 -18
+                 C 44 -14, 50 -6, 56 -4
+                 L 50 2
+                 L 38 -2
+                 L 36 16
+                 L 26 16
+                 L 26 2
+                 L -16 2
+                 L -22 18
+                 L -32 18
+                 L -28 0
+                 L -48 -10 Z"
+              fill="url(#badgerSilverFur)"/>
+        <!-- Badger Head Facial Stripe & Specular Highlight -->
+        <path d="M -46 -15 L -32 -18 L -34 -13 Z" fill="#090703" stroke="none"/>
+        <circle cx="-38" cy="-16" r="1.4" fill="#f59e0b" stroke="none"/>
+        <path d="M -28 -20 C -10 -22, 14 -22, 32 -16" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.8"/>
+      </g>
+
+      <!-- Twisted Silk Torse Wreath (Crimson, Gold & Obsidian) -->
+      <g>
+        <path d="M 338 144 C 364 126, 436 126, 466 144 C 472 152, 466 166, 452 166 C 418 154, 382 154, 348 166 C 334 166, 330 152, 338 144 Z"
+              fill="url(#antiqueGold)"/>
+        <!-- Rounded Silk Plait Segments -->
+        <path d="M 348 140 C 366 135, 380 148, 374 162 L 348 164 C 342 155, 342 144, 348 140 Z"
+              fill="url(#crimsonSilk)"/>
+        <path d="M 376 134 C 396 131, 410 145, 404 159 L 374 161 C 378 150, 376 138, 376 134 Z"
+              fill="url(#antiqueGold)"/>
+        <path d="M 406 134 C 424 135, 436 148, 430 161 L 404 159 C 408 148, 406 138, 406 134 Z"
+              fill="url(#crimsonSilk)"/>
+        <path d="M 432 139 C 448 142, 460 154, 454 164 L 430 162 C 434 152, 432 143, 432 139 Z"
+              fill="url(#velvetObsidian)"/>
+      </g>
+
+      <!-- Forged Steel Knight Close-Helm -->
+      <path d="M 346 166
+               C 366 152, 420 152, 440 170
+               L 448 202
+               L 342 206 Z"
+            fill="url(#forgedSteel)"/>
+      <path d="M 366 158 C 384 154, 408 156, 424 166"
+            fill="none" stroke="#ffffff" stroke-width="1.8" opacity="0.7"/>
+
+      <!-- Angular Pointed Visor & Shadowed Breathing Slits -->
+      <path d="M 340 206
+               L 320 234
+               L 348 256
+               L 416 250
+               L 426 206 Z"
+            fill="url(#steelSpecular)"/>
+      <path d="M 352 214 L 424 210 L 416 250 L 348 256 Z"
+            fill="url(#steelShadowSide)" opacity="0.55" stroke="none"/>
+      <!-- Recessed Eye Visor Slit -->
+      <path d="M 336 208 L 386 212 L 382 221 L 332 217 Z"
+            fill="#090d16"/>
+      <!-- Center Visor Keel & Highlight -->
+      <line x1="348" y1="220" x2="348" y2="254" stroke="#090d16" stroke-width="2.6"/>
+      <line x1="345" y1="221" x2="345" y2="252" stroke="#ffffff" stroke-width="1.2" opacity="0.7"/>
+
+      <!-- Perforated Breathing Holes & Side Gill Louvers -->
+      <g fill="#090d16" stroke="none">
+        <circle cx="364" cy="227" r="2.3"/>
+        <circle cx="375" cy="227" r="2.3"/>
+        <circle cx="386" cy="226" r="2.3"/>
+        <circle cx="364" cy="236" r="2.3"/>
+        <circle cx="375" cy="236" r="2.3"/>
+        <circle cx="386" cy="235" r="2.3"/>
+        <rect x="400" y="216" width="14" height="3.2" rx="1.5"/>
+        <rect x="399" y="223" width="14" height="3.2" rx="1.5"/>
+        <rect x="398" y="230" width="14" height="3.2" rx="1.5"/>
+        <rect x="397" y="237" width="14" height="3.2" rx="1.5"/>
+      </g>
+
+      <!-- Side Hinge Plate & Brass Rivet -->
+      <rect x="414" y="202" width="24" height="28" rx="4" fill="url(#steelShadowSide)"/>
+      <circle cx="426" cy="216" r="4.5" fill="url(#antiqueGold)"/>
+
+      <!-- Sculpted Gorget / Neck Armor with Engraved Cross-Fleur -->
+      <path d="M 340 258
+               L 414 252
+               L 434 306
+               L 368 358
+               L 328 314 Z"
+            fill="url(#forgedSteel)"/>
+      <path d="M 380 256 L 414 252 L 434 306 L 368 358 Z"
+            fill="url(#steelShadowSide)" opacity="0.5" stroke="none"/>
+      <circle cx="338" cy="312" r="2.4" fill="url(#antiqueGold)" stroke="none"/>
+      <circle cx="422" cy="304" r="2.4" fill="url(#antiqueGold)" stroke="none"/>
+      <path d="M 366 280 L 366 326 M 348 298 L 384 298"
+            fill="none" stroke="#0f172a" stroke-width="3.2"/>
+      <path d="M 365 280 L 365 325 M 348 297 L 383 297"
+            fill="none" stroke="#ffffff" stroke-width="1" opacity="0.65"/>
+    </g>
+
+    <!-- =================================================================== -->
+    <!-- BEVELED ANTIQUE GOLD HEATER SHIELD & QUARTERLY PALY ENAMEL FIELD    -->
+    <!-- =================================================================== -->
+    <g>
+      <!-- Outer Forged Antique Gold Shield Frame -->
+      <path d="M 222 336
+               Q 311 318, 400 318
+               Q 489 318, 578 336
+               L 578 502
+               C 578 632, 492 724, 400 772
+               C 308 724, 222 632, 222 502 Z"
+            fill="url(#antiqueGold)" stroke="#090703" stroke-width="3"/>
+
+      <!-- Outer Gold Rim Specular Highlight -->
+      <path d="M 226 340
+               Q 313 322, 400 322
+               Q 487 322, 574 340
+               L 574 500
+               C 574 628, 490 718, 400 766
+               C 310 718, 226 628, 226 500 Z"
+            fill="none" stroke="#fefce8" stroke-width="1.5" opacity="0.75"/>
+
+      <!-- Recessed Shadowed Bevel Channel -->
+      <path d="M 238 352
+               Q 319 336, 400 336
+               Q 481 336, 562 352
+               L 562 500
+               C 562 618, 484 702, 400 746
+               C 316 702, 238 618, 238 500 Z"
+            fill="#090703"/>
+
+      <!-- Quarterly Cloisonné Enamel Shield Field (Clipped) -->
+      <g clip-path="url(#enamelShieldClip)">
+        <!-- Base Canary Gold Enamel Across Full Shield -->
+        <rect x="240" y="340" width="320" height="400" fill="url(#enamelCanary)"/>
+
+        <!-- Q2 (Top-Right): Vertical Black & Gold Paly Stripes -->
+        <g fill="url(#enamelJetStripe)">
+          <rect x="400" y="340" width="22" height="192"/>
+          <rect x="444" y="340" width="22" height="192"/>
+          <rect x="488" y="340" width="22" height="192"/>
+          <rect x="532" y="340" width="24" height="192"/>
+        </g>
+
+        <!-- Q3 (Bottom-Left): Vertical Black & Gold Paly Stripes -->
+        <g fill="url(#enamelJetStripe)">
+          <rect x="244" y="532" width="22" height="208"/>
+          <rect x="288" y="532" width="22" height="208"/>
+          <rect x="332" y="532" width="22" height="208"/>
+          <rect x="376" y="532" width="24" height="208"/>
+        </g>
+
+        <!-- Fine Guilloché Enamel Micro-Engraving -->
+        <rect x="240" y="340" width="320" height="400" fill="url(#guillocheHoney)"/>
+
+        <!-- Metallic Gold Cloisonné Partition Wire -->
+        <line x1="400" y1="340" x2="400" y2="740" stroke="url(#antiqueGold)" stroke-width="2.4"/>
+        <line x1="240" y1="532" x2="560" y2="532" stroke="url(#antiqueGold)" stroke-width="2.4"/>
+      </g>
+
+      <!-- Inner Recessed Enamel Lip Shadow -->
+      <path d="M 244 358
+               Q 322 342, 400 342
+               Q 478 342, 556 358
+               L 556 498
+               C 556 612, 480 692, 400 736
+               C 320 692, 244 612, 244 498 Z"
+            fill="none" stroke="#090703" stroke-width="2.4" filter="url(#innerCrevice)"/>
+
+      <!-- =============================================================== -->
+      <!-- SCULPTED 3D HUFFLEPUFF BADGER RAMPANT (High-Relief Metallic)     -->
+      <!-- =============================================================== -->
+      <g filter="url(#reliefShadow)" stroke="#090703" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+
+        <!-- Bushy Plumed Tail (Right Side) -->
+        <path d="M 464 562
+                 C 492 568, 514 584, 524 602
+                 C 508 608, 492 602, 480 590 Z"
+              fill="url(#badgerSilverFur)"/>
+        <path d="M 484 574 C 498 582, 510 590, 518 598"
+              fill="none" stroke="#090703" stroke-width="1.6"/>
+
+        <!-- Forward Raised Hind Leg (Left) -->
+        <path d="M 382 564
+                 L 348 584
+                 L 326 576
+                 L 322 588
+                 L 348 600
+                 L 392 582 Z"
+              fill="url(#badgerSilverFur)"/>
+        <!-- Claws -->
+        <path d="M 324 579 L 314 575 M 322 585 L 312 585 M 324 590 L 316 595"
+              fill="none" stroke="#fefce8" stroke-width="2"/>
+
+        <!-- Rear Standing Hind Leg (Bottom) -->
+        <path d="M 426 584
+                 L 418 626
+                 L 382 634
+                 L 378 646
+                 L 408 648
+                 L 442 636
+                 L 454 588 Z"
+              fill="url(#badgerSilverFur)"/>
+        <!-- Claws -->
+        <path d="M 380 637 L 370 637 M 378 643 L 368 648 M 384 647 L 376 654"
+              fill="none" stroke="#fefce8" stroke-width="2"/>
+
+        <!-- Sculpted Muscular Badger Torso & Dark Ventral Underbelly -->
+        <path d="M 342 480
+                 C 334 514, 344 552, 374 576
+                 C 394 590, 428 594, 456 580
+                 C 482 566, 488 532, 474 494
+                 C 464 468, 446 446, 426 436
+                 C 392 430, 354 446, 342 480 Z"
+              fill="url(#badgerSilverFur)"/>
+
+        <!-- Dark Obsidian Underbelly & Flank Shading -->
+        <path d="M 344 492
+                 C 338 524, 348 556, 376 576
+                 C 394 588, 422 590, 444 580
+                 C 424 574, 404 562, 394 542
+                 C 386 524, 384 504, 372 492 Z"
+              fill="url(#badgerDarkCoat)" stroke="none"/>
+
+        <!-- Dorsal Fur Texture & Muscle Relief Contours -->
+        <path d="M 442 478 C 456 498, 464 524, 460 552"
+              fill="none" stroke="#ffffff" stroke-width="1.5" opacity="0.75"/>
+        <path d="M 412 496 C 424 512, 430 532, 426 552"
+              fill="none" stroke="#334155" stroke-width="2" opacity="0.7"/>
+
+        <!-- Raised Upper Foreleg (Reaching Up-Left) -->
+        <path d="M 352 464
+                 L 312 436
+                 L 306 408
+                 L 294 410
+                 L 292 436
+                 L 304 454
+                 L 344 484 Z"
+              fill="url(#badgerSilverFur)"/>
+        <!-- Dark Foreleg Underside & Claws -->
+        <path d="M 304 448 L 344 478 L 340 486 L 298 454 Z" fill="url(#badgerDarkCoat)" stroke="none"/>
+        <path d="M 294 414 L 284 406 M 292 422 L 280 420 M 294 430 L 284 436"
+              fill="none" stroke="#fefce8" stroke-width="2.2"/>
+
+        <!-- Extended Lower Foreleg (Reaching Mid-Left) -->
+        <path d="M 366 508
+                 L 316 532
+                 L 298 530
+                 L 294 542
+                 L 314 550
+                 L 332 546
+                 L 378 524 Z"
+              fill="url(#badgerSilverFur)"/>
+        <!-- Claws -->
+        <path d="M 296 533 L 285 530 M 294 540 L 283 542 M 298 546 L 288 552"
+              fill="none" stroke="#fefce8" stroke-width="2.2"/>
+
+        <!-- Sculpted Badger Head & Elongated Snout (Turned Right/Three-Quarter) -->
+        <g>
+          <!-- Head Base (Silver-White Fur) -->
+          <path d="M 368 446
+                   C 366 420, 384 398, 412 396
+                   C 434 394, 456 408, 476 428
+                   C 488 440, 496 452, 490 462
+                   C 482 470, 464 468, 444 462
+                   C 424 456, 404 454, 384 456 Z"
+                fill="url(#badgerSilverFur)"/>
+
+          <!-- Rounded Badger Ears -->
+          <circle cx="394" cy="398" r="10" fill="url(#badgerDarkCoat)"/>
+          <circle cx="394" cy="398" r="4.5" fill="url(#badgerSilverFur)" stroke="none"/>
+          <circle cx="424" cy="394" r="10" fill="url(#badgerDarkCoat)"/>
+          <circle cx="424" cy="394" r="4.5" fill="url(#badgerSilverFur)" stroke="none"/>
+
+          <!-- Iconic Bold Black Facial Stripes -->
+          <path d="M 388 408 C 412 406, 442 416, 472 436 C 456 442, 424 434, 388 424 Z"
+                fill="url(#badgerDarkCoat)" stroke="none"/>
+          <path d="M 396 438 C 420 440, 448 446, 472 454 C 454 462, 424 458, 396 452 Z"
+                fill="url(#badgerDarkCoat)" stroke="none"/>
+
+          <!-- Specular Forehead & Nose Bridge Highlight -->
+          <path d="M 408 402 C 428 404, 452 416, 478 438"
+                fill="none" stroke="#ffffff" stroke-width="1.4" opacity="0.8"/>
+
+          <!-- Glossy Black Snout Tip -->
+          <ellipse cx="488" cy="452" rx="5.5" ry="4.5" fill="#090703" stroke="none"/>
+          <circle cx="487" cy="450.5" r="1.4" fill="#cbd5e1" stroke="none"/>
+
+          <!-- Fierce Golden-Amber Eye -->
+          <circle cx="436" cy="422" r="4" fill="#f59e0b" stroke="#090703" stroke-width="1.2"/>
+          <circle cx="437" cy="421" r="1.3" fill="#ffffff" stroke="none"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- =================================================================== -->
+    <!-- THREE-DIMENSIONAL CURVED ANTIQUE GOLD SCROLL BANNER ("HUFFLEPUFF")  -->
+    <!-- =================================================================== -->
+    <g filter="url(#reliefShadow)" stroke="#090703" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+
+      <!-- Deep Obsidian Ribbon Shadow Backing -->
+      <path d="M 218 730
+               C 180 750, 170 790, 200 818
+               L 210 802
+               C 248 850, 326 870, 400 870
+               C 474 870, 552 850, 590 802
+               L 600 818
+               C 630 790, 620 750, 582 730
+               L 554 758
+               C 514 792, 456 808, 400 808
+               C 344 808, 286 792, 246 758 Z"
+            fill="#090703"/>
+
+      <!-- Left & Right Curling Ribbon Under-Folds -->
+      <path d="M 246 758
+               C 208 748, 180 774, 198 810
+               L 228 798
+               C 228 778, 240 768, 260 770 Z"
+            fill="url(#goldRibbonBackFold)"/>
+      <path d="M 554 758
+               C 592 748, 620 774, 602 810
+               L 572 798
+               C 572 778, 560 768, 540 770 Z"
+            fill="url(#goldRibbonBackFold)"/>
+
+      <!-- Main Cylindrical Burnished Gold U-Banner -->
+      <path d="M 240 772
+               C 286 810, 344 828, 400 828
+               C 456 828, 514 810, 560 772
+               L 600 828
+               C 548 878, 472 898, 400 898
+               C 328 898, 252 878, 200 828 Z"
+            fill="url(#goldRibbonCylindrical)"/>
+
+      <!-- Embossed Inner Gold Rim Bevel -->
+      <path d="M 243 781
+               C 289 818, 344 836, 400 836
+               C 456 836, 511 818, 557 781
+               L 588 824
+               C 539 870, 468 888, 400 888
+               C 332 888, 261 870, 212 824 Z"
+            fill="none" stroke="#fefce8" stroke-width="1.4" opacity="0.8"/>
+
+      <!-- Engraved Serif Lettering ("HUFFLEPUFF") with Chiseled Highlight -->
+      <path id="huffProArc" d="M 216 820 C 276 874, 340 882, 400 882 C 460 882, 524 874, 584 820" fill="none"/>
+      <path id="huffProArcHighlight" d="M 216 821.5 C 276 875.5, 340 883.5, 400 883.5 C 460 883.5, 524 875.5, 584 821.5" fill="none"/>
+
+      <!-- Specular Bevel Underlay -->
+      <text font-family="Georgia, 'Times New Roman', serif"
+            font-size="38"
+            font-weight="bold"
+            letter-spacing="3.5"
+            fill="#fefce8"
+            opacity="0.7"
+            text-anchor="middle">
+        <textPath href="#huffProArcHighlight" startOffset="50%">HUFFLEPUFF</textPath>
+      </text>
+
+      <!-- Deep Engraved Dark Lettering -->
+      <text font-family="Georgia, 'Times New Roman', serif"
+            font-size="38"
+            font-weight="bold"
+            letter-spacing="3.5"
+            fill="#090703"
+            text-anchor="middle">
+        <textPath href="#huffProArc" startOffset="50%">HUFFLEPUFF</textPath>
+      </text>
+    </g>
+
+  </g>
+</svg>
