@@ -15,7 +15,7 @@ db.exec(`
 
 // Define the initial card data
 const cardData = [
-  { name: "Golden Snitch", image_url: "images/snitch.svg" },
+  { name: "Golden Snitch", image_url: "images/winged-ball.svg" },
   { name: "Sorting Hat", image_url: "images/hat.svg" },
   { name: "Magic Wand", image_url: "images/wand.svg" },
   { name: "Owl", image_url: "images/owl.svg" },
@@ -25,8 +25,10 @@ const cardData = [
 
 // Prepare the insert statement
 const insertCard = db.prepare(`
-    INSERT OR IGNORE INTO cards (name, image_url)
+    INSERT INTO cards (name, image_url)
     VALUES (?, ?)
+    ON CONFLICT(name) DO UPDATE SET
+        image_url = excluded.image_url
 `);
 
 // Insert cards into the database
